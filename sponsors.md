@@ -6,7 +6,7 @@
   <td>单次赞助金额</td>
 </tr>
 <tr>
-  <td>暂无</td>
-  <td>0 CNY</td>
+  <td>3379053</td>
+  <td>10 CNY</td>
 </tr>
 </table>
